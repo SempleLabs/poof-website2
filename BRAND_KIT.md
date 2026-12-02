@@ -1171,7 +1171,7 @@ Three kinds only.
 | `favicon-16.png`, `favicon-32.png` | Favicons |
 | `icon-180.png`, `icon-192.png`, `icon-512.png` | App icons — platform rounding does the rounded version |
 | `icon-512-maskable.png` | The mark inset 14% on paper |
-| `og-image.png` | OG image |
+| `og-image-v2.png` | OG image — the same file as the website's |
 
 If you need the wordmark as an image — a slide, a print piece — render it from the component, or typeset it in Bricolage Grotesque 800 with the drawn period per [Logo Usage](#logo-usage). Do not screenshot the header.
 
@@ -1355,7 +1355,7 @@ dashboard, and the Firm Console (planned, on hold, nothing built).
 
 ### December 1, 2026 — the link preview image
 
-- **The OG image is new: `og-image-v2.png`, paper on ink, everything centered.** The first one put the wordmark at the left edge and the mark at the right on a dark-shadowed paper texture, so Facebook's comment previews, which crop to the center, showed blank paper and half a word. The new one keeps the lockup and the brand sentence inside the middle third. Its source is `scripts/og-image/og-image.html`; the old `og-image.png` is gone. The alt text no longer types a period after poof.
+- **The OG image is new: `og-image-v2.png`, paper on ink, everything centered.** The first one put the wordmark at the left edge and the mark at the right on a dark-shadowed paper texture, so Facebook's comment previews, which crop to the center, showed blank paper and half a word. The new one keeps the lockup and the brand sentence inside the middle third. Its source is `scripts/og-image/og-image.html`; the old `og-image.png` is gone. The app (app.poofai.com) uses the same file. The alt text no longer types a period after poof.
 
 ### November 17, 2026 — reports you build by talking; P&L by job; Claude drafts cards (290 features)
 
