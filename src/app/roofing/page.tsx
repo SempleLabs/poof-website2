@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     'Roofing bookkeeping from the signed contract to the job P&L: deposits held until the roof is on, materials ordered and received against the job, decking change orders, sub crews’ 1099s, and reps’ commissions. Poof is free; Poof Agent is $49/mo.',
   alternates: { canonical: 'https://www.poofai.com/roofing' },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Poof for roofing contractors',
     description: 'Deposits, materials, sub crews and a P&L for every roof. Poof is free; Poof Agent is $49 a month.',
     url: 'https://www.poofai.com/roofing',

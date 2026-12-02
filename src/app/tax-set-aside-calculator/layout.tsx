@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     'For sole proprietors and single-member LLC owners: enter your 2026 profit and see how much to set aside for self-employment and income tax, and what to pay by January 15, 2027 under the safe-harbor rule. Free, no account.',
   alternates: { canonical: 'https://www.poofai.com/tax-set-aside-calculator' },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'How much should I set aside for taxes?',
     description: 'Enter your 2026 profit. See the share to set aside and your January 15 estimate. Free, no account.',
     url: 'https://www.poofai.com/tax-set-aside-calculator',

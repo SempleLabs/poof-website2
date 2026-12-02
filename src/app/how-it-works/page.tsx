@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.poofai.com/how-it-works',
   },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'How Poof Works — Connect, propose, approve, sign',
     description:
       'The AI proposes every entry with its evidence. A person approves it. The month closes as a record. Nothing reaches the books unseen.',

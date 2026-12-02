@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.poofai.com/poof-vs-quickbooks',
   },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Poof vs QuickBooks — AI Bookkeeping Comparison',
     description:
       'Compare Poof and QuickBooks side by side: Poof free and Poof Agent $49/mo vs $140/mo QuickBooks Plus, with AI budgeting, cash flow forecasting, job costing, and auto-reconciliation.',

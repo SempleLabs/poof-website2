@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.poofai.com/about',
   },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'About Poof — Built by an Auditor Turned Controller',
     description:
       'Free bookkeeping software with an AI agent you can hire. Built by Austin Semple: two years in audit, then eight as a controller for small businesses.',

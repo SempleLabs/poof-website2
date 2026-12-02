@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.poofai.com/demo',
   },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Book a Demo of Poof',
     description:
       'Pick a time for a free 30-minute demo: the overnight sort, the approval cards and month-end, on books like yours. No pressure.',
