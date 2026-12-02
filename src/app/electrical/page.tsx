@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     'Electrical contractor bookkeeping for shops that run service and projects: service calls closed from a text, panel and generator jobs with deposits and draws, change orders, crew hours on the job, and a P&L for every job. Poof is free; Poof Agent is $49/mo.',
   alternates: { canonical: 'https://www.poofai.com/electrical' },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Poof for electrical contractors',
     description: 'Service calls and project work, each on its own P&L. Poof is free; Poof Agent is $49 a month.',
     url: 'https://www.poofai.com/electrical',

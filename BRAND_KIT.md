@@ -334,7 +334,8 @@ Lowercase **poof** in Bricolage Grotesque 800, ink on paper. **No period.** The 
 ### Clear Space and Pairing
 - Minimum clear space around the lockup or the mark alone: **the height of the o.**
 - The mark is also the assistant's icon and the only icon for Poof.
-- On social banners and the OG image the mark sits at the right edge, the wordmark and sentence at the left; they are not joined.
+- On social banners the mark sits at the right edge, the wordmark and sentence at the left; they are not joined.
+- On the OG image (the link preview) the lockup and the sentence sit together in the center, paper on ink, inside the middle third: Facebook's comment previews and WhatsApp crop to the center. Source: `scripts/og-image/`.
 
 ### Do's and Don'ts
 - **Do** set the lockup ink on paper or paper on ink. Those are the only two.
@@ -350,7 +351,7 @@ Lowercase **poof** in Bricolage Grotesque 800, ink on paper. **No period.** The 
 
 | Surface | Lockup | Mark | Notes |
 |---|---|---|---|
-| Website (`poof-website2`) | `src/components/PoofWordmark.tsx` | `src/components/PoofMark.tsx`, `public/poof-mark.svg`, `public/poof-mark-on-ink.svg` | Favicons, app icons, and `og-image.png` are generated from the SVG |
+| Website (`poof-website2`) | `src/components/PoofWordmark.tsx` | `src/components/PoofMark.tsx`, `public/poof-mark.svg`, `public/poof-mark-on-ink.svg` | Favicons and app icons are generated from the SVG; `og-image-v2.png` is rendered from `scripts/og-image/og-image.html` |
 | App (`apps/poof-web`) | `PoofWordmark` | `PoofMark`, `public/poof-mark.svg` | Same geometry; colors from `src/theme/shared-theme.ts` |
 
 ---
@@ -1157,8 +1158,7 @@ Three kinds only.
 | `favicon-192x192.png` | 192px |
 | `favicon-512x512.png` | 512px |
 | `icon-512-maskable.png` | 512px, the mark inset 14% on paper, for maskable icons |
-| `og-image.png` | 1200 × 630 — wordmark + the brand sentence + the mark, typeset on the ledger texture |
-| `ledger-texture.jpg` | The generated ledger paper used under the OG image |
+| `og-image-v2.png` | 1200 × 630 — the lockup and the brand sentence centered, paper on ink. Source and render command in `scripts/og-image/` |
 
 **Removed — do not reference:** `poof-logo.png`, `poof-logo2.png`, `poof-logo-cloud.png`, `poof-logo-gold.png`, `poof-logo-purple-to-blue.png`, `poof-logo-with-purple-background.png`.
 
@@ -1171,7 +1171,7 @@ Three kinds only.
 | `favicon-16.png`, `favicon-32.png` | Favicons |
 | `icon-180.png`, `icon-192.png`, `icon-512.png` | App icons — platform rounding does the rounded version |
 | `icon-512-maskable.png` | The mark inset 14% on paper |
-| `og-image.png` | OG image |
+| `og-image-v2.png` | OG image — the same file as the website's |
 
 If you need the wordmark as an image — a slide, a print piece — render it from the component, or typeset it in Bricolage Grotesque 800 with the drawn period per [Logo Usage](#logo-usage). Do not screenshot the header.
 
@@ -1352,6 +1352,10 @@ dashboard, and the Firm Console (planned, on hold, nothing built).
 ---
 
 ## Changelog
+
+### December 1, 2026 — the link preview image
+
+- **The OG image is new: `og-image-v2.png`, paper on ink, everything centered.** The first one put the wordmark at the left edge and the mark at the right on a dark-shadowed paper texture, so Facebook's comment previews, which crop to the center, showed blank paper and half a word. The new one keeps the lockup and the brand sentence inside the middle third. Its source is `scripts/og-image/og-image.html`; the old `og-image.png` is gone. The app (app.poofai.com) uses the same file. The alt text no longer types a period after poof.
 
 ### November 17, 2026 — reports you build by talking; P&L by job; Claude drafts cards (290 features)
 

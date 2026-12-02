@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     'List who you paid in 2026 and see who gets a 1099-NEC or 1099-MISC at the new $2,000 line, who doesn’t and why, which W-9s are missing, and the February 1, 2027 deadline. Free, no account.',
   alternates: { canonical: 'https://www.poofai.com/1099-checker' },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Do I owe these contractors a 1099?',
     description: 'List who you paid in 2026. See who gets a 1099 at the $2,000 line, and which W-9s are missing. Free, no account.',
     url: 'https://www.poofai.com/1099-checker',

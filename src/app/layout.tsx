@@ -47,10 +47,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/og-image.png',
+        url: '/og-image-v2.png',
         width: 1200,
         height: 630,
-        alt: 'poof. The work disappears. The evidence doesn\'t.',
+        alt: 'The Poof mark and wordmark on dark ink, over the line: The work disappears. The evidence doesn\'t.',
       },
     ],
   },
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Poof — The work disappears. The evidence doesn\'t.',
     description: 'AI bookkeeping for the person who signs the close. Every write waits on a card with its evidence. Poof is free; Poof Agent is $49/mo.',
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
   },
 }
 

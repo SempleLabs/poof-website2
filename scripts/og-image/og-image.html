@@ -1,0 +1,62 @@
+<!doctype html>
+<!--
+  Source for public/og-image-v2.png, the link preview every page shares (1200 x 630).
+  Render it with scripts/og-image/README.md. Everything sits in the middle third so
+  center and square crops (Facebook comments, WhatsApp, some iMessage views) keep it whole.
+-->
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: #12211A; /* ink */
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+    font-family: 'Bricolage Grotesque', sans-serif;
+  }
+  /* the ledger rules, faint on ink */
+  .rules {
+    position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 41px, rgba(238, 242, 234, 0.05) 41px, rgba(238, 242, 234, 0.05) 42px);
+  }
+  .block { position: relative; display: flex; flex-direction: column; align-items: center; }
+  /* lockup: mark at 1.15x the type, gap 0.32em, shared vertical center */
+  .lockup { display: flex; align-items: center; gap: 45px; }
+  .word {
+    font-weight: 800; font-size: 140px; letter-spacing: -0.05em; line-height: 0.9;
+    color: #EEF2EA; transform: translateY(-6px);
+  }
+  .line {
+    font-weight: 700; font-size: 54px; letter-spacing: -0.02em; line-height: 64px;
+    text-align: center; margin-top: 46px;
+  }
+  .l1 { color: #EEF2EA; }
+  .l2 { color: #A9D8B8; } /* light green: the accent on ink */
+</style>
+</head>
+<body>
+  <div class="rules"></div>
+  <div class="block">
+    <div class="lockup">
+      <!-- the mark on ink: D1 geometry, disc paper, survivor light green -->
+      <svg width="161" height="161" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M30 10 A22 22 0 0 0 30 54 Z" fill="#E8EFE9"/>
+        <circle cx="38" cy="12" r="3.6" fill="#E8EFE9"/>
+        <circle cx="45.5" cy="20" r="3.4" fill="#E8EFE9"/>
+        <circle cx="49" cy="32" r="3.2" fill="#E8EFE9"/>
+        <circle cx="45.5" cy="44" r="3.4" fill="#E8EFE9"/>
+        <circle cx="38" cy="52" r="3.6" fill="#E8EFE9"/>
+        <circle cx="53" cy="16" r="2" fill="#E8EFE9"/>
+        <circle cx="53" cy="48" r="2" fill="#E8EFE9"/>
+        <circle cx="58.5" cy="32" r="2.6" fill="#A9D8B8"/>
+      </svg>
+      <div class="word">poof</div>
+    </div>
+    <div class="line"><span class="l1">The work disappears.</span><br><span class="l2">The evidence doesn&rsquo;t.</span></div>
+  </div>
+</body>
+</html>

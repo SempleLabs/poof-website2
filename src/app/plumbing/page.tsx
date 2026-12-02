@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     'Plumbing bookkeeping built for a high count of small tickets: the tech closes the job from a text, parts come off your price list at cost, the van is counted from a phone, and every job has a P&L. Poof is free; Poof Agent is $49/mo.',
   alternates: { canonical: 'https://www.poofai.com/plumbing' },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Poof for plumbing shops',
     description: 'Hundreds of small tickets a month, each with its own P&L. Poof is free; Poof Agent is $49 a month.',
     url: 'https://www.poofai.com/plumbing',

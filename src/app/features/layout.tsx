@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.poofai.com/features',
   },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Poof Features — 290 Tools, Free to Start',
     description:
       '290 features: AI categorization, budgeting, cash flow forecasting, invoicing, job costing, receipt scanning, auto-reconciliation, 14 reports, and any other report you ask for. Poof is free; Poof Agent is $49/mo.',

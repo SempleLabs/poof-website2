@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     `Tell Poof who you paid. Poof collects the W-9s, files your 1099-NEC and 1099-MISC forms with the IRS, and emails or mails every contractor their copy. No IRS filer code needed. The first ${FILING_1099.freeFormsPerYear} forms each year are free, then ${dollars(FILING_1099.perForm)} a form. 2026 forms are due February 1, 2027.`,
   alternates: { canonical: 'https://www.poofai.com/1099s' },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Tell Poof who you paid. Poof files the 1099s.',
     description: `W-9s collected, forms filed with the IRS, copies emailed or mailed. The first ${FILING_1099.freeFormsPerYear} forms each year free.`,
     url: 'https://www.poofai.com/1099s',

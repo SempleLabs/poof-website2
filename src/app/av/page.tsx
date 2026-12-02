@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     'Deposits held until the install is done, equipment ordered and received against the project, draws and change orders, and a P&L for every project: equipment, labor and subs, quoted against actual. Poof is free; Poof Agent is $49/mo.',
   alternates: { canonical: 'https://www.poofai.com/av' },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Poof for AV integrators',
     description: 'The books from the signed proposal to the project P&L. Poof is free; Poof Agent is $49 a month.',
     url: 'https://www.poofai.com/av',

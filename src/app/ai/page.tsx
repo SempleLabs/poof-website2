@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.poofai.com/ai',
   },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Poof in Claude and ChatGPT',
     description: 'Ask Claude or ChatGPT about your books. Poof keeps the numbers, and nothing your AI asks for lands until you approve it.',
     url: 'https://www.poofai.com/ai',

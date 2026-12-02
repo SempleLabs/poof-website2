@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     'HVAC bookkeeping that starts at the call: the tech closes the job from a text, the invoice drafts itself, maintenance plans are earned per tune-up, install deposits stay unearned, and every job has a P&L. Poof is free; Poof Agent is $49/mo.',
   alternates: { canonical: 'https://www.poofai.com/hvac' },
   openGraph: {
-    images: ['/og-image.png'],
+    images: ['/og-image-v2.png'],
     title: 'Poof for HVAC shops',
     description: 'From the no-heat call to the per-job P&L. Poof is free; Poof Agent is $49 a month.',
     url: 'https://www.poofai.com/hvac',
