@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
 }
 
-const UPDATED = 'November 17, 2026'
+const UPDATED = 'December 6, 2026'
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -119,6 +119,48 @@ export default function PrivacyPolicyPage() {
               assistants, or from the assistant itself. Access also ends if you are removed from the company.
             </li>
           </ul>
+        </Section>
+
+        <Section title="Connecting QuickBooks Online">
+          <p>
+            You can connect a QuickBooks Online company to Poof to bring your books over. Nothing is read until someone in
+            your Poof company who keeps the books chooses <span className="font-medium">Connect QuickBooks</span>, signs in to
+            Intuit and picks the QuickBooks company. Intuit handles that sign-in; Poof never sees your Intuit password.
+          </p>
+          <ul className="list-disc pl-6 space-y-2">
+            <li>
+              <span className="font-medium">What Poof reads:</span> the company&rsquo;s name and settings (its fiscal year and
+              currency), the chart of accounts, customers, vendors, products and services, the trial balance, and the open
+              invoices and unpaid bills reports. It can also read this year&rsquo;s journal entries, a choice you make when you
+              bring the books over. If you choose to keep Poof in step until you switch, it reads the journal and trial
+              balance again each night.
+            </li>
+            <li>
+              <span className="font-medium">Poof only reads.</span> It never creates, changes or deletes anything in your
+              QuickBooks. What it reads waits on an approval card in Poof, and nothing goes into your books in Poof until a
+              person in your company approves it, or a standing rule your company set up does.
+            </li>
+            <li>
+              <span className="font-medium">How it&rsquo;s used:</span> only to set up and keep your company&rsquo;s books in
+              Poof. It is not sold, and it is not shared with other Poof customers. Poof reads QuickBooks directly, not through
+              an AI model. If you ask Poof&rsquo;s assistant to bring the books over, the assistant sees a summary of the
+              approval card: the company&rsquo;s name, what each line brings, and the totals. Once you approve the books,
+              they are part of your Poof account, and Poof&rsquo;s AI features work with them like the rest of your books
+              (see OpenAI above).
+            </li>
+            <li>
+              <span className="font-medium">What we keep:</span> the books you approve, kept like the rest of your account
+              data, and what was read for each approval card, kept with that import as with a file import. The keys that let
+              Poof read QuickBooks are encrypted, and they are erased when you disconnect. We keep a record that the
+              connection existed: which QuickBooks company, who connected it, and when it started and ended.
+            </li>
+            <li>
+              <span className="font-medium">Your controls:</span> disconnect any time in Poof under Settings &rarr; Import
+              books, or from the apps list in QuickBooks. After that, Poof can&rsquo;t read your QuickBooks. The books you
+              already brought over stay in Poof, and nothing in QuickBooks changes.
+            </li>
+          </ul>
+          <p>QuickBooks and Intuit are trademarks of Intuit Inc. Poof is not made or endorsed by Intuit.</p>
         </Section>
 
         <Section title="Cookies &amp; tracking">
