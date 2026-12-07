@@ -148,6 +148,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/switch-from-xero`,
+      lastModified: new Date('2026-12-07'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/ai`,
       lastModified: BUILD_DATE,
       changeFrequency: 'monthly',

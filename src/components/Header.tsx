@@ -14,6 +14,7 @@ const AUDIENCES: [string, string][] = [
   ['/1099s', 'Paying contractors'],
   ['/close', 'Bookkeepers and firms'],
   ['/poof-vs-quickbooks', 'Leaving QuickBooks'],
+  ['/switch-from-xero', 'Leaving Xero'],
 ]
 const LIVE_DEMO = 'https://app.poofai.com/demo'
 
