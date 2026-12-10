@@ -9,6 +9,7 @@ import PoofWordmark from './PoofWordmark'
 // "A bookkeeper" lives on the Pricing page (Done for you) and the hero button; About and
 // "Bookkeeping service" are in the footer. The audience pages match the hero's "You…" links.
 const AUDIENCES: [string, string][] = [
+  ['/industries', 'Every industry'],
   ['/trades', 'Service shops'],
   ['/av', 'AV integrators'],
   ['/1099s', 'Paying contractors'],

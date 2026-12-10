@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import IndustryPage, { COST_ANSWER, PERSON_ANSWER, SWITCH_ANSWER } from '@/components/IndustryPage'
+import IndustryPage, { TRADES_PARENT, COST_ANSWER, PERSON_ANSWER, SWITCH_ANSWER } from '@/components/IndustryPage'
 
 export const metadata: Metadata = {
   title: 'Poof for HVAC shops: bookkeeping from the service call to the per-job P&L | Poof',
@@ -20,6 +20,8 @@ export default function HvacPage() {
   return (
     <IndustryPage
       slug="hvac"
+      parent={TRADES_PARENT}
+      guidesH2="Guides and templates for your trade."
       eyebrow="For HVAC shops"
       h1={<>From the no-heat call to the per-job P&amp;L.</>}
       lede={
@@ -111,7 +113,7 @@ export default function HvacPage() {
           answer:
             'They don’t install anything. The tech gets each job as a link in a text, replies YES once, and works the job from the phone: on my way, arrived, readings, photos, parts, the customer’s signature. What a part cost the shop comes from your price list, never from the tech.',
         },
-        { question: 'What does it cost?', answer: COST_ANSWER('the dispatch board, the tech’s link, maintenance plans, per-job P&L') },
+        { question: 'What does it cost?', answer: COST_ANSWER('the dispatch board, the tech’s link, maintenance plans, per-job P&L', { trades: true }) },
         { question: 'Can someone just do the books for us?', answer: PERSON_ANSWER },
         {
           question: 'Who is this for?',
