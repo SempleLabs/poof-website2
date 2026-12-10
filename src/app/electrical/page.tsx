@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import IndustryPage, { COST_ANSWER, PERSON_ANSWER, SWITCH_ANSWER } from '@/components/IndustryPage'
+import IndustryPage, { TRADES_PARENT, COST_ANSWER, PERSON_ANSWER, SWITCH_ANSWER } from '@/components/IndustryPage'
 
 export const metadata: Metadata = {
   title: 'Poof for electrical contractors: service calls and project work in one set of books | Poof',
@@ -20,6 +20,8 @@ export default function ElectricalPage() {
   return (
     <IndustryPage
       slug="electrical"
+      parent={TRADES_PARENT}
+      guidesH2="Guides and templates for your trade."
       eyebrow="For electrical contractors"
       h1={<>Service calls and project work. One set of books.</>}
       lede={
@@ -110,7 +112,7 @@ export default function ElectricalPage() {
           answer:
             'With timesheets on, each one clocks in from a link on the phone, with breaks and “clock in & on my way”, and the office approves the week. Approved hours put labor on each job at what payroll actually cost, and approved hours export to your payroll provider. Poof doesn’t run payroll; it posts the pay run from your provider’s reports.',
         },
-        { question: 'What does it cost?', answer: COST_ANSWER('quotes, purchase orders, progress billing, per-job P&L') },
+        { question: 'What does it cost?', answer: COST_ANSWER('quotes, purchase orders, progress billing, per-job P&L', { trades: true }) },
         { question: 'Can someone just do the books for us?', answer: PERSON_ANSWER },
         {
           question: 'Who is this for?',

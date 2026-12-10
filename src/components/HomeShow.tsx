@@ -20,6 +20,7 @@ const AUDIENCES: [string, string][] = [
   ['You do your own books', '/autopilot'],
   ['You want someone to do them', '/bookkeeper'],
   ['You run a service shop', '/trades'],
+  ['See Poof for your industry', '/industries'],
   ['You paid contractors this year', '/1099s'],
   ['You keep books for clients', '/close'],
   ['You are leaving QuickBooks', '/poof-vs-quickbooks'],
