@@ -118,9 +118,10 @@ export default function SwitchFromXeroPage() {
                   yourself, and nothing in Xero changes. Keep it as your record of the years before you switched.
                 </li>
                 <li>
-                  <strong className="text-slate-900">GST in New Zealand.</strong> Tell Poof whether you&apos;re registered,
-                  your basis and how often you file, and it works out each GST return from your books. You file it in myIR
-                  as you do today, then mark it filed and match the payment. Australia&apos;s BAS is next.
+                  <strong className="text-slate-900">GST in New Zealand and Australia.</strong> Tell Poof whether
+                  you&apos;re registered, your basis and how often you file, and it works out each GST return or BAS from
+                  your books. You file it in myIR or lodge it with the ATO as you do today, then mark it done and match
+                  the payment.
                 </li>
                 <li>
                   <strong className="text-slate-900">One currency.</strong> Poof keeps your books in one currency, the
