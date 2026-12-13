@@ -118,8 +118,9 @@ export default function SwitchFromXeroPage() {
                   yourself, and nothing in Xero changes. Keep it as your record of the years before you switched.
                 </li>
                 <li>
-                  <strong className="text-slate-900">GST is next.</strong> Poof doesn&apos;t prepare GST returns yet. If you
-                  file GST, keep doing it the way you do today until it&apos;s in Poof.
+                  <strong className="text-slate-900">GST in New Zealand.</strong> Tell Poof whether you&apos;re registered,
+                  your basis and how often you file, and it works out each GST return from your books. You file it in myIR
+                  as you do today, then mark it filed and match the payment. Australia&apos;s BAS is next.
                 </li>
                 <li>
                   <strong className="text-slate-900">One currency.</strong> Poof keeps your books in one currency, the
