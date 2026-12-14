@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import IndustryPage, { COST_ANSWER, PERSON_ANSWER, SWITCH_ANSWER } from '@/components/IndustryPage'
+import IndustryPage, { TRADES_PARENT, COST_ANSWER, PERSON_ANSWER, SWITCH_ANSWER } from '@/components/IndustryPage'
 
 export const metadata: Metadata = {
   title: 'Poof for plumbing shops: bookkeeping from the service call to the per-job P&L | Poof',
@@ -20,6 +20,8 @@ export default function PlumbingPage() {
   return (
     <IndustryPage
       slug="plumbing"
+      parent={TRADES_PARENT}
+      guidesH2="Guides and templates for your trade."
       eyebrow="For plumbing shops"
       h1={<>Every ticket on its own P&amp;L. Even the $340 ones.</>}
       lede={
@@ -111,7 +113,7 @@ export default function PlumbingPage() {
           answer:
             'They don’t need to. The tech picks the part from your price list and the cost comes from the catalogue, never from the tech’s form. When a supply-house bill arrives, a difference from the purchase order becomes a card to accept or dispute.',
         },
-        { question: 'What does it cost?', answer: COST_ANSWER('the dispatch board, the tech’s link, truck stock, per-job P&L') },
+        { question: 'What does it cost?', answer: COST_ANSWER('the dispatch board, the tech’s link, truck stock, per-job P&L', { trades: true }) },
         { question: 'Can someone just do the books for us?', answer: PERSON_ANSWER },
         {
           question: 'Who is this for?',

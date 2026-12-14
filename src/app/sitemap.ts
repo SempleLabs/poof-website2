@@ -52,6 +52,48 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/industries`,
+      lastModified: new Date('2026-12-10'),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/contractors`,
+      lastModified: new Date('2026-12-10'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/freelancers`,
+      lastModified: new Date('2026-12-10'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/it-services`,
+      lastModified: new Date('2026-12-10'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/short-term-rentals`,
+      lastModified: new Date('2026-12-10'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/cleaning`,
+      lastModified: new Date('2026-12-10'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/landscaping`,
+      lastModified: new Date('2026-12-10'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/hvac`,
       lastModified: new Date('2026-11-19'),
       changeFrequency: 'monthly',

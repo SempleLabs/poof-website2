@@ -62,7 +62,7 @@ export default function Home() {
           Poof keeps the books for a small business: the ledger, invoices and quotes, bills, the cash plan, the 1099s and month-end. The software is free for good. Poof Agent, $49 a month, is the AI that does the work while you sleep, and everything it prepares waits on a card with its evidence until a person says yes. If you&apos;d rather not do the books at all, a bookkeeper who works in Poof will, and every job is quoted.
         </p>
         <p className="text-lg text-muted max-w-[62ch] leading-[1.45] mt-3">
-          Run a service shop? <Link href="/trades" className="text-ledger-600 font-semibold hover:text-ledger-700">Poof for shops</Link> adds the dispatch board and the technician&apos;s field link to the same account, free, and the AI receptionist as an add-on at $99 a month.
+          Freelancers, contractors, IT firms, rental hosts and service shops each get the parts that fit their work: see <Link href="/industries" className="text-ledger-600 font-semibold hover:text-ledger-700">Poof by industry</Link>. Run a service shop? <Link href="/trades" className="text-ledger-600 font-semibold hover:text-ledger-700">Poof for shops</Link> adds the dispatch board and the technician&apos;s field link to the same account, free, and the AI receptionist as an add-on at $99 a month.
         </p>
         <div className="flex flex-wrap gap-2.5 mt-6">
           <Link href="/features" className="inline-block rounded-lg border-[1.5px] border-ink text-ink font-semibold text-[15px] px-[18px] py-[11px] hover:bg-paper-2 transition-colors">All 290 features</Link>

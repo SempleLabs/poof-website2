@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import IndustryPage, { COST_ANSWER, PERSON_ANSWER } from '@/components/IndustryPage'
+import IndustryPage, { TRADES_PARENT, COST_ANSWER, PERSON_ANSWER } from '@/components/IndustryPage'
 
 export const metadata: Metadata = {
   title: 'Poof for roofing contractors: deposits, materials, sub crews and a P&L for every roof | Poof',
@@ -20,6 +20,8 @@ export default function RoofingPage() {
   return (
     <IndustryPage
       slug="roofing"
+      parent={TRADES_PARENT}
+      guidesH2="Guides and templates for your trade."
       eyebrow="For roofing contractors"
       h1={<>A P&amp;L for every roof, from the deposit to the dumpster.</>}
       lede={
@@ -114,7 +116,7 @@ export default function RoofingPage() {
           answer:
             'Yes. A crew’s bill goes on the job it was for, as subcontract labor, so it counts against that roof’s margin and not your overhead. Poof requests the crew’s W-9 at the first payment and files their 1099s in January.',
         },
-        { question: 'What does it cost?', answer: COST_ANSWER('quotes and deposits, purchase orders, change orders, per-job P&L') },
+        { question: 'What does it cost?', answer: COST_ANSWER('quotes and deposits, purchase orders, change orders, per-job P&L', { trades: true }) },
         { question: 'Can someone just do the books for us?', answer: PERSON_ANSWER },
         {
           question: 'Who is this for?',

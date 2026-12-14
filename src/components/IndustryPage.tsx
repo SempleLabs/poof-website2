@@ -28,15 +28,23 @@ export interface IndustryPageProps {
   /** A sentence someone would type into Ask Poof, without the quotes. */
   reportAsk: string
   reportFollowUp: string
-  /** Free guides and templates for this trade: [title, href, one line]. */
+  /** Free guides and templates for this industry: [title, href, one line]. Empty hides the section. */
   guides: [string, string, string][]
+  /** The heading over the guides. Trade pages say "your trade". */
+  guidesH2?: string
+  /** The breadcrumb's middle item: the hub this page belongs to. Defaults to the industries hub. */
+  parent?: [string, string]
   faqH2: string
   faqs: { question: string; answer: string }[]
 }
 
-/** The page for one industry. /av is the model; the trade pages share this layout so each one is only its copy. */
+/** The hub a trade page sits under. Every other industry page sits under /industries. */
+export const TRADES_PARENT: [string, string] = ['Poof for shops', '/trades']
+
+/** The page for one industry. /av is the model; the industry pages share this layout so each one is only its copy. */
 export default function IndustryPage(p: IndustryPageProps) {
   const url = `https://www.poofai.com/${p.slug}`
+  const [parentName, parentPath] = p.parent ?? ['Industries', '/industries']
   return (
     <main id="main-content" className="min-h-screen bg-paper">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getFaqPageSchema(p.faqs)) }} />
@@ -46,7 +54,7 @@ export default function IndustryPage(p: IndustryPageProps) {
           __html: JSON.stringify(
             getBreadcrumbSchema([
               { name: 'Home', url: 'https://www.poofai.com' },
-              { name: 'Poof for shops', url: 'https://www.poofai.com/trades' },
+              { name: parentName, url: `https://www.poofai.com${parentPath}` },
               { name: p.eyebrow, url },
             ])
           ),
@@ -124,11 +132,11 @@ export default function IndustryPage(p: IndustryPageProps) {
         </div>
       </section>
 
-      <section className="py-14 border-t border-rule">
+      {p.guides.length > 0 && <section className="py-14 border-t border-rule">
         <div className="max-w-[860px] mx-auto px-4 sm:px-6">
           <p className="font-mono text-xs tracking-[0.08em] uppercase text-muted mb-3">Free, no sign-up</p>
           <h2 className="font-display text-3xl sm:text-4xl leading-[1.05] tracking-[-0.035em] text-ink mb-6 text-balance">
-            Guides and templates for your trade.
+            {p.guidesH2 ?? 'Guides and templates for your business.'}
           </h2>
           <ul className="border-t border-ink">
             {p.guides.map(([title, href, line]) => (
@@ -139,7 +147,7 @@ export default function IndustryPage(p: IndustryPageProps) {
             ))}
           </ul>
         </div>
-      </section>
+      </section>}
 
       <section className="py-14 border-t border-rule">
         <div className="max-w-[860px] mx-auto px-4 sm:px-6">
@@ -162,12 +170,19 @@ export default function IndustryPage(p: IndustryPageProps) {
   )
 }
 
-/** Shared FAQ answers, so the price and the person are said the same way on every trade page. */
-export const COST_ANSWER = (included: string) =>
-  `Poof is free, including ${included} and the close. Poof Agent, the AI that reads every receipt, sorts every transaction and answers anything you ask, is $49 a month, and your first 30 days of it are free. The price doesn’t change with trucks or technicians. The AI receptionist is a separate add-on: $99 a month with 1,000 minutes, then 12¢ a minute.`
+/** Shared FAQ answers, so the price and the person are said the same way on every industry page. */
+export const COST_ANSWER = (included: string, opts: { trades?: boolean } = {}) =>
+  `Poof is free, including ${included} and the close. Poof Agent, the AI that reads every receipt, sorts every transaction and answers anything you ask, is $49 a month, and your first 30 days of it are free. ` +
+  (opts.trades
+    ? 'The price doesn’t change with trucks or technicians. The AI receptionist is a separate add-on: $99 a month with 1,000 minutes, then 12¢ a minute.'
+    : 'The price doesn’t change with how many customers, invoices or people you have.')
 
 export const PERSON_ANSWER =
   'Yes. Ask for a bookkeeper who works in Poof: say how far behind the books are, roughly how many transactions you have a month, and whether you run payroll. A person usually gets back to you within a business day with a quote for the job.'
+
+/** For a business that isn't a field-service shop: the books come over; there are no price lists or equipment to bring. */
+export const BOOKS_SWITCH_ANSWER = (from: string) =>
+  `No. ${from} Moving from QuickBooks Online starts from the trial balance, with your customers, vendors and open invoices and bills; Xero comes over from its export files. Connect the bank and start the month in Poof. If the books are behind, a bookkeeper who works in Poof can catch them up first.`
 
 export const SWITCH_ANSWER = (tools: string) =>
   `No. Keep ${tools}. Bring the export (your price list, customers and service addresses, equipment and members) by email or dropped into Ask Poof; each file shows a preview and becomes a card to approve. Moving from QuickBooks works the same way, starting from the trial balance. Connect the bank and start the month in Poof. If the books are behind, a bookkeeper who works in Poof can catch them up first.`

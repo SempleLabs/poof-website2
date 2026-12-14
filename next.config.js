@@ -17,7 +17,6 @@ const nextConfig = {
       { source: '/service-businesses', destination: '/', permanent: true },
       { source: '/new-llc', destination: '/', permanent: true },
       { source: '/profit-analysis', destination: '/', permanent: true },
-      { source: '/freelancers', destination: '/', permanent: true },
       { source: '/tax-season', destination: '/', permanent: true },
       { source: '/spreadsheet-bookkeeping', destination: '/', permanent: true },
       { source: '/quickbooks-alternative', destination: '/poof-vs-quickbooks', permanent: true },
